@@ -135,7 +135,7 @@ Can't have both. Can't force permissioned into public market dynamics.
 ---
 
 11/ Full analysis with on-chain data:
-https://github.com/Tyche1107/gs-dap-public-chain
+https://github.com/Adeline117/gs-dap-public-chain
 
 Public RWA protocol TVL comparison.
 Canton vs Public blockchain trade-offs.
@@ -274,7 +274,7 @@ Mixing strategies = falling between two stools.
 ---
 
 10/ Full data:
-https://github.com/Tyche1107/gs-dap-public-chain
+https://github.com/Adeline117/gs-dap-public-chain
 
 9 public RWA protocols analyzed.
 Canton vs Ethereum trade-offs quantified.
