@@ -23,7 +23,7 @@
 **Messaging:**
 - "GS DAP serves government and supranational entities"
 - "Average deal size: $167M (vs $10M-$50M for public RWA)"
-- "We're the Goldman Sachs of tokenized assets—premium, exclusive"
+- "We're the Goldman Sachs of tokenized assets: premium, exclusive"
 
 ---
 
@@ -243,10 +243,10 @@
 
 ## What NOT to Do
 
-### ❌ Don't Try to Compete with Public RWA on Their Turf
-**Temptation:** "We should make Canton permissionless to capture $1.85B!"
+### Don't Try to Compete with Public RWA on Their Turf
+The temptation here is "We should make Canton permissionless to capture $1.85B."
 
-**Why Not:**
+Why not:
 - Existing 3 clients chose Canton BECAUSE it's permissioned
 - Opening Canton → clients leave → valuation collapses
 - Can't out-DeFi Ondo/Centrifuge (they're native, you're not)
@@ -255,12 +255,10 @@
 - Accept niche OR launch separate public product (dual-track)
 - Don't destroy Canton trying to chase public market
 
-### ❌ Don't Overpromise on Spin-Out Valuation
-**Current Rumor:** $500M valuation
+### Don't Overpromise on Spin-Out Valuation
+The current rumor is a $500M valuation. In reality, a 1.00x TVL multiple at 3 clients is already generous.
 
-**Reality:** 1.00x TVL multiple at 3 clients is already generous.
-
-**Risk:**
+Risk:
 - Promise $500M → Deliver $200M → Investor lawsuits
 - Promise 50 clients → Deliver 10 → "Growth story" collapses
 
@@ -268,10 +266,10 @@
 - Under-promise: "$300M-$500M range depending on client pipeline"
 - Over-deliver: Hit $600M by adding 5 new clients
 
-### ❌ Don't Spin Out Too Early
-**Goldman's Advantage:** Brand, balance sheet, regulatory licenses
+### Don't Spin Out Too Early
+Goldman's advantage is its brand, balance sheet, and regulatory licenses.
 
-**Post-Spin-Out:**
+Post-spin-out:
 - Separate company
 - Less brand equity ("GS DAP" vs "Goldman Sachs")
 - Harder to attract ultra-large clients (who want Goldman directly)
@@ -357,4 +355,4 @@ They're playing a different game.
 **Current $500M valuation = fair for 3 clients.  
 Future $2B valuation = achievable with execution.**
 
-Focus. Execute. Win the niche, then expand.
+Win the niche first, then expand.
